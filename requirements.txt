@@ -1,0 +1,9 @@
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+transformers
+torch
+streamlit
+pandas
+python-dotenv
+requests
